@@ -1,0 +1,19 @@
+---
+title: "index"
+author: "Marioro"
+date: "2026-12-09"
+output:
+  github_document:
+    html_preview: false
+  htlm_document:
+    toc: true
+    number_sections: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Hola Mario de GitHUb
+
+Hola 2
